@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parikshit Saha — CV</title>
+  <meta name="description" content="Portfolio and CV of Parikshit Saha — Web Developer, Game Creator, and Application Designer."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #111623;
+      --muted: #94a3b8;
+      --text: #e5e7eb;
+      --brand: #60a5fa;
+      --accent: #22d3ee;
+      --success: #16a34a;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg), #0a0c12 60%);
+    }
+
+    .wrap {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--card);
+      border-radius: 20px;
+      border: 1px solid rgba(148, 163, 184, 0.15);
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .id {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex: 1;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 20px rgba(34, 211, 238, 0.3);
+      flex-shrink: 0;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin: 0;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-weight: 500;
+      margin-top: 6px;
+    }
+
+    .btn {
+      border: none;
+      background: linear-gradient(135deg, var(--brand), var(--accent));
+      color: #061018;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-block;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-top: 25px;
+      border: 1px solid rgba(148, 163, 184, 0.15);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 20px;
+      color: var(--brand);
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    a.inline {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    a.inline:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 25px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact-btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .call-btn {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: white;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .call-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 720px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .id {
+        flex-direction: column;
+      }
+
+      .avatar {
+        width: 100px;
+        height: 100px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .wrap {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="id">
+        <div class="avatar">
+          <img src="C:\Users\Nemo\Downloads\PARIKSHIT PHOTOS\PARIKSHIT WITH SCOOTY (CLOSE SHOOT).jpeg" alt="Parikshit Saha" />
+        </div>
+        <div>
+          <h1>Parikshit Saha</h1>
+          <div class="subtitle">Web Developer | Game Creator | Application Designer</div>
+          <p style="margin-top:10px; color:var(--muted); max-width:500px;">
+            I am passionate about creating interactive digital experiences.
+            From building dynamic websites and functional web apps to designing
+            engaging browser games, I love bringing creative ideas to life through code.
+          </p>
+        </div>
+      </div>
+      <div>
+        <a href="javascript:window.print()" class="btn">Download / Print CV</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        I’m a student and self-taught developer with experience in building responsive websites,
+        browser-based games, and Python applications. I enjoy solving complex problems and
+        continuously learning new technologies to improve my craft.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Skills</h2>
+      <ul>
+        <li>Frontend: HTML, CSS, JavaScript, React, Tailwind CSS</li>
+        <li>Backend: Node.js, Express.js, MongoDB, MySQL</li>
+        <li>Programming: Python, C++</li>
+        <li>Game Development: p5.js, HTML Canvas</li>
+        <li>Tools: Git, GitHub, Netlify, Vercel</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Nebula Runner</strong> – A fast-paced HTML5 space game where you dodge asteroids and collect energy orbs to score high.</li>
+        <li><strong>Pixel Jump</strong> – A fun platformer where you guide a tiny pixel hero across moving platforms and avoid falling into the void.</li>
+        <li><strong>School Expo 2025</strong> – A high-performance website designed for a school event with SEO optimization.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Education</h2>
+      <p><strong>Narayana School, Raiganj</strong><br>Department of Computer Science — Present</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <ul>
+        <li><strong>Email:</strong> <a class="inline" href="mailto:sahaparikshit05@gmail.com">sahaparikshit05@gmail.com</a></li>
+        <li><strong>Phone:</strong> +91-8170045358</li>
+        <li><strong>Location:</strong> Raiganj, India</li>
+        <li><strong>GitHub:</strong> <a class="inline" href="https://github.com/parikshitsaha08" target="_blank">github.com/parikshitsaha08</a></li>
+        <li><strong>Instagram:</strong> <a class="inline" href="https://www.instagram.com/parikshhit_here/" target="_blank">@parikshhit_here</a></li>
+      </ul>
+
+      <div class="contact-btns">
+        <a href="tel:+918170045358" class="call-btn">📞 Call Now</a>
+        <a href="mailto:sahaparikshit05@gmail.com" class="btn">📧 Email Me</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© 2025 Parikshit Saha</div>
+      <div>
+        <a class="inline" href="https://github.com/parikshitsaha08" target="_blank">GitHub</a> ·
+        <a class="inline" href="https://www.instagram.com/parikshhit_here/" target="_blank">Instagram</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
